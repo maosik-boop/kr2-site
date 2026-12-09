@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Изменяем кириллицу на латиницу по клику</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="header-row">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="44" height="44" alt="Логотип: Солнце на орбите"><span>Солнечная система</span></a>
+    <div class="graphic-links">
+      <a href="gallery.html" title="Галерея изображений"><img src="images/thumbs/earth.jpg" width="60" alt="Земля — перейти в галерею"></a>
+      <a href="https://www.nasa.gov/" target="_blank" rel="noopener" title="NASA — откроется в новом окне"><img src="images/external.png" width="32" height="32" alt="Внешний сайт NASA (новое окно)"></a>
+    </div>
+  </div>
+  <nav aria-label="Основная навигация">
+    <ul class="nav-group">
+      <li class="nav-title">Страницы</li>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="table.html">Таблица</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="order.html">Запись на наблюдение</a></li>
+        <li><a href="planets.html#saturn">Сатурн (закладка)</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Задания DOM и JS</li>
+        <li><a href="dom.html">DOM_JS: чтение</a></li>
+        <li><a href="latin.html" class="active" aria-current="page">Кириллица → латиница</a></li>
+        <li><a href="task.html">Алгоритмическая задача</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Внешние сайты</li>
+      <li><a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA ↗</a></li>
+      <li><a href="https://www.roscosmos.ru/" target="_blank" rel="noopener">Роскосмос ↗</a></li>
+      <li><a href="https://ru.wikipedia.org/wiki/Солнечная_система" target="_blank" rel="noopener">Википедия ↗</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<h1>Изменяем кириллицу на латиницу по клику</h1>
+<p>Нажмите кнопку — фамилия, имя и год рождения будут записаны латиницей (год — римскими цифрами).</p>
+<div class="passport">
+  <div class="page">
+    <h3>Страница 2</h3>
+    <dl>
+      <dt>Паспорт выдан</dt><dd>ОТДЕЛОМ УФМС РОССИИ ПО Г. МОСКВЕ (учебный макет)</dd>
+      <dt>Дата выдачи</dt><dd>15.03.2019</dd>
+      <dt>Код подразделения</dt><dd>000-000</dd>
+      <dt>Серия и номер</dt><dd>00 00 000000</dd>
+    </dl>
+  </div>
+  <div class="page">
+    <h3>Страница 3</h3>
+    <img class="photo" src="images/avatar.png" width="120" alt="Место для фотографии">
+    <p class="small-note">Данные учебного макета; личные данные, кроме фамилии, имени и года рождения, изменены.</p>
+    <p>Фамилия: <span id="surname">Петрухина</span></p>
+    <p>Имя: <span id="first_name">Анастасия</span></p>
+    <p>Отчество: <span id="patronymic">Ивановна</span></p>
+    <p>Пол: <span id="sex">жен.</span></p>
+    <p>Дата рождения: <span id="birth_date">12.05.2007</span></p>
+    <p>Год рождения: <span id="birth_year">2007</span></p>
+    <p>Место рождения: <span id="birth_place">г. Москва</span></p>
+  </div>
+</div>
+<p class="actions">
+  <button type="button" id="toLatin">Изменить на латиницу</button>
+  <button type="button" id="toCyrillic">Вернуть кириллицу</button>
+</p>
+<p id="for_click" class="hint">Можно также просто кликнуть по этому абзацу.</p>
+</main>
+<footer class="site-footer">
+  <div>Учебная контрольная работа · 2026 · Студент: Петрухина Анастасия, группа Б25ДЗ25</div>
+  <div><a href="#top">↑ К началу страницы</a> · <a href="index.html">На главную</a></div>
+</footer>
+<script src="scripts/latin.js"></script>
+</body>
+</html>

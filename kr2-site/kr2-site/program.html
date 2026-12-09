@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <!-- Адаптивность: ширина области просмотра равна ширине экрана устройства, масштаб 100% -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Я и моя образовательная программа</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- ШАПКА И НАВИГАЦИЯ: одинаковые на всех страницах. Класс active и aria-current отмечают текущую страницу -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html"><img src="./images/logo.png" alt="Логотип: Солнце на орбите"><span>Солнечная система</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+        <li><a href="./index.html">Главная</a></li>
+        <li><a href="./planets.html">Планеты</a></li>
+        <li><a href="./observe.html">Запись на наблюдение</a></li>
+        <li><a href="./program.html" class="active" aria-current="page">Я и моя программа</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- начало уникального содержания страницы -->
+  <main class="container">
+    <h1 id="top">Я и моя образовательная программа</h1>
+    <nav class="page-toc" aria-label="Навигация по странице">
+      <strong>На этой странице:</strong>
+      <a href="#section-1">Раздел 1. Образовательная программа</a>
+      <a href="#section-2">Раздел 2. Студентка, руководитель и менеджер</a>
+      <a href="#top">к началу страницы</a>
+    </nav>
+
+    <section id="section-1">
+      <h2>Раздел 1. Образовательная программа</h2>
+      <h3 id="program-title">Гейм-дизайн</h3>
+      <p class="muted" id="program-level"></p>
+      <p id="program-description"></p>
+      <p id="program-details"></p>
+      <p><a id="program-link" href="https://design.hse.ru/ba/design/game" target="_blank" rel="noopener">Сайт образовательной программы ↗</a></p>
+      <p class="to-top"><a href="#top">↑ к началу страницы</a></p>
+    </section>
+
+    <section id="section-2">
+      <h2>Раздел 2. Студентка, руководитель и менеджер</h2>
+      <p class="muted">Данные загружаются из файла <code>data/program.json</code>.</p>
+      <!-- Сюда скрипт js/program.js вставляет три карточки людей из JSON -->
+      <div class="cards" id="people-list">
+        <noscript><p class="notice">Для показа данных нужен включённый JavaScript.</p></noscript>
+      </div>
+      <p class="to-top"><a href="#top">↑ к началу страницы</a></p>
+    </section>
+  </main>
+  <!-- окончание уникального содержания страницы -->
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Учебная контрольная работа 2 · 2026 · Петрухина Анастасия, группа Б25ДЗ25</span>
+      <a href="#top">↑ К началу страницы</a>
+    </div>
+  </footer>
+  <script src="./js/program.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная — Солнечная система</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="header-row">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="44" height="44" alt="Логотип: Солнце на орбите"><span>Солнечная система</span></a>
+    <div class="graphic-links">
+      <a href="gallery.html" title="Галерея изображений"><img src="images/thumbs/earth.jpg" width="60" alt="Земля — перейти в галерею"></a>
+      <a href="https://www.nasa.gov/" target="_blank" rel="noopener" title="NASA — откроется в новом окне"><img src="images/external.png" width="32" height="32" alt="Внешний сайт NASA (новое окно)"></a>
+    </div>
+  </div>
+  <nav aria-label="Основная навигация">
+    <ul class="nav-group">
+      <li class="nav-title">Страницы</li>
+        <li><a href="index.html" class="active" aria-current="page">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="table.html">Таблица</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="order.html">Запись на наблюдение</a></li>
+        <li><a href="planets.html#saturn">Сатурн (закладка)</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Задания DOM и JS</li>
+        <li><a href="dom.html">DOM_JS: чтение</a></li>
+        <li><a href="latin.html">Кириллица → латиница</a></li>
+        <li><a href="task.html">Алгоритмическая задача</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Внешние сайты</li>
+      <li><a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA ↗</a></li>
+      <li><a href="https://www.roscosmos.ru/" target="_blank" rel="noopener">Роскосмос ↗</a></li>
+      <li><a href="https://ru.wikipedia.org/wiki/Солнечная_система" target="_blank" rel="noopener">Википедия ↗</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<h1>Солнечная система</h1>
+<img class="hero" src="images/hero.jpg" width="1200" height="360" alt="Солнце, Земля, Марс и Юпитер на фоне звёздного неба">
+<nav class="page-toc" aria-label="Навигация по странице">
+  <strong>На этой странице:</strong>
+  <ul>
+    <li><a href="#about">Раздел 1. О проекте</a></li>
+    <li><a href="#structure">Раздел 2. Состав системы</a></li>
+    <li><a href="#howto">Раздел 3. Как пользоваться сайтом</a></li>
+    <li><a href="#top">к началу</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <h2>Раздел 1. О проекте</h2>
+  <p>Этот сайт — небольшой справочник о нашем космическом доме: о Солнце, восьми планетах и о том, как они устроены. Изображения планет нарисованы специально для сайта, а факты сверены с открытыми данными NASA.</p>
+  <p>Что вы найдёте на сайте:</p>
+  <ul>
+    <li>краткие описания каждой планеты и Солнца;
+      <ul>
+        <li>внутренние планеты земной группы;</li>
+        <li>газовые и ледяные гиганты;</li>
+      </ul>
+    </li>
+    <li>галерею изображений в крупном размере;</li>
+    <li>сводную таблицу характеристик;</li>
+    <li>формы обратной связи и записи на наблюдение звёздного неба.</li>
+  </ul>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+
+<section id="structure">
+  <h2>Раздел 2. Состав системы</h2>
+  <figure>
+    <img src="images/orbits.jpg" width="600" height="300" alt="Схема орбит планет вокруг Солнца">
+    <figcaption><b>Рис. 1.</b> Схематичное расположение планет. Масштабы расстояний и размеров условные: в реальности расстояния между орбитами гораздо больше размеров планет.</figcaption>
+  </figure>
+  <p>Солнце содержит около 99,86 % всей массы системы. Остальное — планеты, их спутники, астероиды и кометы.</p>
+  <ol class="roman">
+    <li>Звезда — Солнце.</li>
+    <li>Планеты (в порядке удаления от Солнца):
+      <ol>
+        <li>Меркурий, Венера, Земля, Марс;</li>
+        <li>Юпитер, Сатурн;</li>
+        <li>Уран, Нептун.</li>
+      </ol>
+    </li>
+    <li>Малые тела: астероиды, кометы, объекты пояса Койпера.</li>
+  </ol>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+
+<section id="howto">
+  <h2>Раздел 3. Как пользоваться сайтом</h2>
+  <ul>
+    <li>Меню наверху одинаково на всех страницах; текущая страница выделена цветом.</li>
+    <li>Ссылка «Сатурн (закладка)» ведёт сразу к описанию планеты внутри страницы «Планеты».</li>
+    <li>Ссылки со стрелкой ↗ открываются в новом окне.</li>
+    <li>Миниатюры в галерее открывают крупные изображения 600×400 в новой вкладке.</li>
+  </ul>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <div>Учебная контрольная работа · 2026 · Студент: Петрухина Анастасия, группа Б25ДЗ25</div>
+  <div><a href="#top">↑ К началу страницы</a> · <a href="index.html">На главную</a></div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Солнечная система</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="header-row">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="44" height="44" alt="Логотип: Солнце на орбите"><span>Солнечная система</span></a>
+    <div class="graphic-links">
+      <a href="gallery.html" title="Галерея изображений"><img src="images/thumbs/earth.jpg" width="60" alt="Земля — перейти в галерею"></a>
+      <a href="https://www.nasa.gov/" target="_blank" rel="noopener" title="NASA — откроется в новом окне"><img src="images/external.png" width="32" height="32" alt="Внешний сайт NASA (новое окно)"></a>
+    </div>
+  </div>
+  <nav aria-label="Основная навигация">
+    <ul class="nav-group">
+      <li class="nav-title">Страницы</li>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="table.html">Таблица</a></li>
+        <li><a href="contacts.html" class="active" aria-current="page">Контакты</a></li>
+        <li><a href="order.html">Запись на наблюдение</a></li>
+        <li><a href="planets.html#saturn">Сатурн (закладка)</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Задания DOM и JS</li>
+        <li><a href="dom.html">DOM_JS: чтение</a></li>
+        <li><a href="latin.html">Кириллица → латиница</a></li>
+        <li><a href="task.html">Алгоритмическая задача</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Внешние сайты</li>
+      <li><a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA ↗</a></li>
+      <li><a href="https://www.roscosmos.ru/" target="_blank" rel="noopener">Роскосмос ↗</a></li>
+      <li><a href="https://ru.wikipedia.org/wiki/Солнечная_система" target="_blank" rel="noopener">Википедия ↗</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<h1>Контактные данные</h1>
+<nav class="page-toc" aria-label="Навигация по странице">
+  <strong>На этой странице:</strong>
+  <ul>
+    <li><a href="#form1">Раздел 1. Форма</a></li>
+    <li><a href="#top">к началу</a></li>
+  </ul>
+</nav>
+<section id="form1">
+  <h2>Раздел 1. Форма с личными данными</h2>
+  <p>Заполните поля и нажмите «Отправить» — данные уйдут на удалённый сервер и откроются в новой вкладке.</p>
+  <!-- Для сервера курса: action="http://185.182.111.214:7633/cgi-bin/form_api.py" -->
+  <form action="https://httpbin.org/get" method="get" id="UserContacts" name="UserContacts" target="_blank">
+    <p><label>Фамилия: <input type="text" name="surname" value="Петрухина" required></label></p>
+    <p><label>Имя: <input type="text" name="first_name" value="Анастасия" required></label></p>
+    <p><label>Группа: <input type="text" name="student_group" value="Б25ДЗ25" required></label></p>
+    <p><label>Мобильный телефон: <input type="tel" name="mobile_phone" value="+79256820017" pattern="[+0-9 ()\-]{10,20}" required></label></p>
+    <p><label>Электронная почта: <input type="email" name="email" value="anivpetrukhina@edu.hse.ru" required></label></p>
+    <p><label>Дата отправки сообщения: <input type="date" name="message_date" id="message_date" value="2026-10-20" required></label></p>
+    <p><label>Сообщение:<br><textarea name="message" rows="3" cols="50">Здравствуйте! Хочу узнать больше о Солнечной системе.</textarea></label></p>
+    <p><input type="submit" value="Отправить"> <input type="reset" value="Очистить"></p>
+  </form>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <div>Учебная контрольная работа · 2026 · Студент: Петрухина Анастасия, группа Б25ДЗ25</div>
+  <div><a href="#top">↑ К началу страницы</a> · <a href="index.html">На главную</a></div>
+</footer>
+<script src="scripts/forms.js"></script>
+</body>
+</html>

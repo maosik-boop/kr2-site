@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Планеты — Солнечная система</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="header-row">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="44" height="44" alt="Логотип: Солнце на орбите"><span>Солнечная система</span></a>
+    <div class="graphic-links">
+      <a href="gallery.html" title="Галерея изображений"><img src="images/thumbs/earth.jpg" width="60" alt="Земля — перейти в галерею"></a>
+      <a href="https://www.nasa.gov/" target="_blank" rel="noopener" title="NASA — откроется в новом окне"><img src="images/external.png" width="32" height="32" alt="Внешний сайт NASA (новое окно)"></a>
+    </div>
+  </div>
+  <nav aria-label="Основная навигация">
+    <ul class="nav-group">
+      <li class="nav-title">Страницы</li>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html" class="active" aria-current="page">Планеты</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="table.html">Таблица</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="order.html">Запись на наблюдение</a></li>
+        <li><a href="planets.html#saturn">Сатурн (закладка)</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Задания DOM и JS</li>
+        <li><a href="dom.html">DOM_JS: чтение</a></li>
+        <li><a href="latin.html">Кириллица → латиница</a></li>
+        <li><a href="task.html">Алгоритмическая задача</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Внешние сайты</li>
+      <li><a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA ↗</a></li>
+      <li><a href="https://www.roscosmos.ru/" target="_blank" rel="noopener">Роскосмос ↗</a></li>
+      <li><a href="https://ru.wikipedia.org/wiki/Солнечная_система" target="_blank" rel="noopener">Википедия ↗</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<h1>Планеты и Солнце</h1>
+<nav class="page-toc" aria-label="Навигация по странице">
+  <strong>На этой странице:</strong>
+  <ul>
+    <li><a href="#classes">Раздел 1. Классификация</a></li>
+    <li><a href="#star">Раздел 2. Звезда</a></li>
+    <li><a href="#inner">Раздел 3. Планеты земной группы</a></li>
+    <li><a href="#giants">Раздел 4. Гиганты</a></li>
+    <li><a href="#top">к началу</a></li>
+  </ul>
+</nav>
+
+<section id="classes">
+  <h2>Раздел 1. Классификация</h2>
+  <p>Планеты делят на группы по составу и размерам.</p>
+  <h3>Состав системы (ненумерованный вложенный список)</h3>
+  <ul class="disc-square">
+    <li>Звезда
+      <ul>
+        <li>Солнце</li>
+      </ul>
+    </li>
+    <li>Планеты земной группы
+      <ul>
+        <li>Меркурий и Венера</li>
+        <li>Земля и Марс</li>
+      </ul>
+    </li>
+    <li>Планеты-гиганты
+      <ul>
+        <li>Газовые: Юпитер и Сатурн</li>
+        <li>Ледяные: Уран и Нептун</li>
+      </ul>
+    </li>
+  </ul>
+  <h3>Порядок от Солнца (нумерованный вложенный список)</h3>
+  <ol class="roman-arabic">
+    <li>Внутренние планеты
+      <ol start="3">
+        <li>Меркурий</li>
+        <li>Венера</li>
+        <li>Земля</li>
+        <li>Марс</li>
+      </ol>
+    </li>
+    <li>Внешние планеты
+      <ol start="3">
+        <li>Юпитер</li>
+        <li>Сатурн</li>
+        <li>Уран</li>
+        <li>Нептун</li>
+      </ol>
+    </li>
+  </ol>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+
+<section id="star">
+  <h2>Раздел 2. Звезда</h2>
+  <article id="sun" class="planet">
+    <figure>
+      <img src="images/big/sun.jpg" width="300" height="200" alt="Рисунок: Солнце">
+      <figcaption>Солнце. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Солнце</h3>
+      <p>Звезда спектрального класса G2V, «жёлтый карлик». Диаметр около 1,39 млн км, температура поверхности около 5500 °C, возраст около 4,6 млрд лет. Солнечный свет доходит до Земли примерно за 8 минут 20 секунд.</p>
+    </div>
+  </article>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+
+<section id="inner">
+  <h2>Раздел 3. Планеты земной группы</h2>
+  <p>Небольшие твёрдые планеты с каменной поверхностью.</p>
+  <article id="mercury" class="planet">
+    <figure>
+      <img src="images/big/mercury.jpg" width="300" height="200" alt="Рисунок: Меркурий">
+      <figcaption>Меркурий. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Меркурий</h3>
+      <p>Самая близкая к Солнцу и самая маленькая планета. Год на Меркурии длится 88 земных суток. Атмосферы почти нет, поэтому перепад температур огромен: от примерно −180 °C ночью до +430 °C днём.</p>
+    </div>
+  </article>
+  <article id="venus" class="planet">
+    <figure>
+      <img src="images/big/venus.jpg" width="300" height="200" alt="Рисунок: Венера">
+      <figcaption>Венера. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Венера</h3>
+      <p>Самая горячая планета: из-за плотной атмосферы из углекислого газа и парникового эффекта температура у поверхности около 465 °C, а давление примерно в 90 раз больше земного. Вращается в обратную сторону — Солнце восходит на западе.</p>
+    </div>
+  </article>
+  <article id="earth" class="planet">
+    <figure>
+      <img src="images/big/earth.jpg" width="300" height="200" alt="Рисунок: Земля">
+      <figcaption>Земля. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Земля</h3>
+      <p>Единственная известная планета с жизнью. Около 71 % поверхности покрыто океанами. Естественный спутник один — Луна, она вызывает приливы и стабилизирует наклон оси планеты.</p>
+    </div>
+  </article>
+  <article id="mars" class="planet">
+    <figure>
+      <img src="images/big/mars.jpg" width="300" height="200" alt="Рисунок: Марс">
+      <figcaption>Марс. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Марс</h3>
+      <p>«Красная планета»: цвет ей придают оксиды железа в грунте. На Марсе находится гора Олимп высотой около 22 км — одна из самых высоких известных гор Солнечной системы. Спутников два: Фобос и Деймос.</p>
+    </div>
+  </article>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+
+<section id="giants">
+  <h2>Раздел 4. Гиганты</h2>
+  <p>Крупные планеты без твёрдой поверхности, с кольцами и множеством спутников.</p>
+  <article id="jupiter" class="planet">
+    <figure>
+      <img src="images/big/jupiter.jpg" width="300" height="200" alt="Рисунок: Юпитер">
+      <figcaption>Юпитер. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Юпитер</h3>
+      <p>Крупнейшая планета: её масса больше, чем у всех остальных планет вместе взятых. Большое красное пятно — гигантский атмосферный вихрь, который наблюдают уже более 150 лет.</p>
+    </div>
+  </article>
+  <article id="saturn" class="planet">
+    <figure>
+      <img src="images/big/saturn.jpg" width="300" height="200" alt="Рисунок: Сатурн">
+      <figcaption>Сатурн. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Сатурн</h3>
+      <p>Знаменит системой колец из льда и каменных обломков. Средняя плотность планеты меньше плотности воды. Крупнейший спутник — Титан, единственный спутник с плотной атмосферой.</p>
+    </div>
+  </article>
+  <article id="uranus" class="planet">
+    <figure>
+      <img src="images/big/uranus.jpg" width="300" height="200" alt="Рисунок: Уран">
+      <figcaption>Уран. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Уран</h3>
+      <p>Ледяной гигант, открытый Уильямом Гершелем в 1781 году. Ось вращения наклонена почти на 98°, поэтому Уран словно «катится на боку». Голубовато-зелёный цвет даёт метан в атмосфере.</p>
+    </div>
+  </article>
+  <article id="neptune" class="planet">
+    <figure>
+      <img src="images/big/neptune.jpg" width="300" height="200" alt="Рисунок: Нептун">
+      <figcaption>Нептун. Рисунок выполнен для сайта; размеры условные.</figcaption>
+    </figure>
+    <div>
+      <h3>Нептун</h3>
+      <p>Самая далёкая планета. Её существование сначала предсказали расчётами, а затем нашли в телескоп в 1846 году. На Нептуне дуют самые быстрые ветры в системе — до 2000 км/ч. Один оборот вокруг Солнца занимает около 165 лет.</p>
+    </div>
+  </article>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <div>Учебная контрольная работа · 2026 · Студент: Петрухина Анастасия, группа Б25ДЗ25</div>
+  <div><a href="#top">↑ К началу страницы</a> · <a href="index.html">На главную</a></div>
+</footer>
+
+</body>
+</html>

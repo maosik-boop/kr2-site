@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Решение алгоритмической задачи</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="header-row">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="44" height="44" alt="Логотип: Солнце на орбите"><span>Солнечная система</span></a>
+    <div class="graphic-links">
+      <a href="gallery.html" title="Галерея изображений"><img src="images/thumbs/earth.jpg" width="60" alt="Земля — перейти в галерею"></a>
+      <a href="https://www.nasa.gov/" target="_blank" rel="noopener" title="NASA — откроется в новом окне"><img src="images/external.png" width="32" height="32" alt="Внешний сайт NASA (новое окно)"></a>
+    </div>
+  </div>
+  <nav aria-label="Основная навигация">
+    <ul class="nav-group">
+      <li class="nav-title">Страницы</li>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="table.html">Таблица</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="order.html">Запись на наблюдение</a></li>
+        <li><a href="planets.html#saturn">Сатурн (закладка)</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Задания DOM и JS</li>
+        <li><a href="dom.html">DOM_JS: чтение</a></li>
+        <li><a href="latin.html">Кириллица → латиница</a></li>
+        <li><a href="task.html" class="active" aria-current="page">Алгоритмическая задача</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Внешние сайты</li>
+      <li><a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA ↗</a></li>
+      <li><a href="https://www.roscosmos.ru/" target="_blank" rel="noopener">Роскосмос ↗</a></li>
+      <li><a href="https://ru.wikipedia.org/wiki/Солнечная_система" target="_blank" rel="noopener">Википедия ↗</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<h1>Решение алгоритмической задачи</h1>
+<p name="formulation">Определить значение функции Z = 1/(XY) при произвольных X и Y.</p>
+<!-- Для сервера курса: action="http://185.182.111.214:7633/cgi-bin/form_api.py" -->
+<form action="https://httpbin.org/get" method="get" id="UserEnter" name="UserEnter" target="_blank">
+  <ul class="plain">
+    <li>Формулировка задачи<br>
+      <textarea cols="60" rows="4" id="task" name="formulation">Определить значение функции Z = 1/(XY) при произвольных X и Y.</textarea></li>
+    <li>X: <input id="x" name="x" type="number" step="any" value="2"></li>
+    <li>Y: <input id="y" name="y" type="number" step="any" value="4"></li>
+    <li>Результат решения задачи (Z): <input id="result" name="result" size="50" value="не определён" readonly></li>
+    <li>действие 1: <input id="verify" type="button" value="Проверить"></li>
+    <li>действие 2: <input id="send" type="button" value="Отправить на сервер"></li>
+  </ul>
+</form>
+<p id="message" class="hint" aria-live="polite"></p>
+</main>
+<footer class="site-footer">
+  <div>Учебная контрольная работа · 2026 · Студент: Петрухина Анастасия, группа Б25ДЗ25</div>
+  <div><a href="#top">↑ К началу страницы</a> · <a href="index.html">На главную</a></div>
+</footer>
+<script src="scripts/task.js"></script>
+</body>
+</html>

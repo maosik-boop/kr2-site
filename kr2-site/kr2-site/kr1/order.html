@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись на наблюдение — Солнечная система</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="header-row">
+    <a class="brand" href="index.html"><img src="images/logo.png" width="44" height="44" alt="Логотип: Солнце на орбите"><span>Солнечная система</span></a>
+    <div class="graphic-links">
+      <a href="gallery.html" title="Галерея изображений"><img src="images/thumbs/earth.jpg" width="60" alt="Земля — перейти в галерею"></a>
+      <a href="https://www.nasa.gov/" target="_blank" rel="noopener" title="NASA — откроется в новом окне"><img src="images/external.png" width="32" height="32" alt="Внешний сайт NASA (новое окно)"></a>
+    </div>
+  </div>
+  <nav aria-label="Основная навигация">
+    <ul class="nav-group">
+      <li class="nav-title">Страницы</li>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="planets.html">Планеты</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="table.html">Таблица</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="order.html" class="active" aria-current="page">Запись на наблюдение</a></li>
+        <li><a href="planets.html#saturn">Сатурн (закладка)</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Задания DOM и JS</li>
+        <li><a href="dom.html">DOM_JS: чтение</a></li>
+        <li><a href="latin.html">Кириллица → латиница</a></li>
+        <li><a href="task.html">Алгоритмическая задача</a></li>
+    </ul>
+    <ul class="nav-group">
+      <li class="nav-title">Внешние сайты</li>
+      <li><a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA ↗</a></li>
+      <li><a href="https://www.roscosmos.ru/" target="_blank" rel="noopener">Роскосмос ↗</a></li>
+      <li><a href="https://ru.wikipedia.org/wiki/Солнечная_система" target="_blank" rel="noopener">Википедия ↗</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<h1>Запись на наблюдение звёздного неба</h1>
+<nav class="page-toc" aria-label="Навигация по странице">
+  <strong>На этой странице:</strong>
+  <ul>
+    <li><a href="#form2">Раздел 1. Заявка</a></li>
+    <li><a href="#top">к началу</a></li>
+  </ul>
+</nav>
+<section id="form2">
+  <h2>Раздел 1. Заявка на вечер наблюдений</h2>
+  <p>Выберите объект, дату и дополнительные услуги. Скрытые поля и значения по умолчанию тоже отправляются на сервер.</p>
+  <form action="https://httpbin.org/get" method="get" id="ObservationOrder" name="ObservationOrder" target="_blank">
+    <p><label>Имя наблюдателя (text): <input type="text" name="visitor_name" value="Анастасия Петрухина" required></label></p>
+    <p><label>Число участников (number): <input type="number" name="guests_count" min="1" max="20" value="2" required></label></p>
+
+    <fieldset>
+      <legend>Что хотим увидеть (radio)</legend>
+      <label><input type="radio" name="target_object" value="moon"> Луна</label>
+      <label><input type="radio" name="target_object" value="mars"> Марс</label>
+      <label><input type="radio" name="target_object" value="jupiter" checked> Юпитер</label>
+      <label><input type="radio" name="target_object" value="saturn"> Сатурн</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Дополнительно (checkbox)</legend>
+      <label><input type="checkbox" name="rent_telescope" value="yes" checked> Аренда телескопа</label>
+      <label><input type="checkbox" name="hot_tea" value="yes"> Горячий чай</label>
+      <label><input type="checkbox" name="star_map" value="yes" checked> Бумажная карта неба</label>
+    </fieldset>
+
+    <p><label>Дата наблюдения (date): <input type="date" name="observation_date" value="2026-11-14" required></label></p>
+    <p><label>Пароль заявки (password): <input type="password" name="booking_password" value="stars2026" required></label></p>
+    <p><label>Пожелания:<br><textarea name="comment" rows="3" cols="50">Хотим увидеть кольца Сатурна.</textarea></label></p>
+
+    <input type="hidden" name="event_id" value="observation-2026-11">
+    <input type="hidden" name="source_page" value="order.html">
+    <p><input type="submit" value="Отправить заявку"> <input type="reset" value="Сбросить"></p>
+  </form>
+  <p class="to-top"><a href="#top">↑ к началу</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <div>Учебная контрольная работа · 2026 · Студент: Петрухина Анастасия, группа Б25ДЗ25</div>
+  <div><a href="#top">↑ К началу страницы</a> · <a href="index.html">На главную</a></div>
+</footer>
+
+</body>
+</html>
